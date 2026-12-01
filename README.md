@@ -5,5 +5,5 @@
 Always remember that: 
 
 $$
-肘击 \int ^{- \infty} _{+ \infty} \frac{\sin x}{x} \mathrm d x 还在肘。
+肘击 \int ^{+ \infty} _{- \infty} \frac{\sin x}{x} \mathrm d x 还在肘。
 $$
